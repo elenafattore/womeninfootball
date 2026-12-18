@@ -1,0 +1,29 @@
+/* Color palette */
+:root {
+  --wif-dark: #111318;
+  --wif-light: #F8F9FA;
+  --wif-red: #C8102E;
+}
+
+/* Navbar dark background */
+.nav-darkbg {
+  background-color: var(--wif-dark);
+}
+
+/* Turn the green logo into white */
+.logo-white {
+  filter: brightness(0) invert(1);
+}
+
+/* Custom red button */
+.red-button {
+  background-color: var(--wif-red);
+  color: #FFFFFF;
+  border: 1px solid var(--wif-red);
+}
+
+.red-button:hover {
+  background-color: #a50d26;
+  color: #FFFFFF;
+  border-color: #a50d26;
+}
