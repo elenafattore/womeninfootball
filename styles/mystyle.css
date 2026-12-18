@@ -28,3 +28,24 @@
   border-color: #a50d26;
 }
 
+/* Hero section: height, dark overlay, and background photo */
+.hero-section {
+  min-height: 75vh;
+  background-color: var(--wif-dark);
+  background-image:
+    linear-gradient(
+      to right,
+      rgba(17, 19, 24, 0.95) 0%,
+      rgba(17, 19, 24, 0.80) 45%,
+      rgba(17, 19, 24, 0.50) 100%
+    ),
+    url("../imgs/hero-image.jpeg");
+  background-size: cover;
+  background-position: right center;
+  background-repeat: no-repeat;
+}
+/* Red label above the hero title */
+.red-badge {
+  background-color: var(--wif-red);
+  color: #FFFFFF;
+}

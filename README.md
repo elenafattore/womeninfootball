@@ -15,8 +15,10 @@ The goal is to redesign the layout and visual identity using a custom color pale
 - `imgs/` — Images and visual assets
 - `presentation/` — Technical presentation (Revealjs `.qmd` and `.html`)
 
-## Credits
-*(To be completed)*
+## Credits & Assets
+
+* **Logo:** Official *Women in Football* (WIF) logo taken from the original [Women in Football website](https://www.womeninfootball.co.uk/) and used strictly for educational purposes.
+* **Hero Image (`imgs/hero-image.jpg`):** Custom illustration generated with Google Gemini to reflect the original website's stadium aesthetic and *Women in Football* branding.
 
 ## AI Use Declaration
 *(To be completed before final submission)*
