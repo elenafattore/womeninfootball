@@ -15,11 +15,11 @@
 <body>
  <header class="sticky-top">
     <nav class="navbar navbar-expand-lg navbar-dark nav-darkbg border-bottom border-secondary border-opacity-25">
-      <div class="container">
+      <div class="container-fluid px-4">
 
         <!-- Original logo inverted to white via CSS -->
         <a class="navbar-brand d-flex align-items-center" href="#hero">
-          <img src="./imgs/logo.png" alt="Women in Football logo" height="60" class="logo-white">
+          <img src="./imgs/logo.png" alt="Women in Football logo" height="65" class="logo-white">
         </a>
 
         <!-- Responsive hamburger button -->
@@ -53,7 +53,46 @@
       </div>
     </nav>
    </header>
-  
+   <!-- Main content of the page -->
+  <main>
+
+    <!-- Hero section: main banner with background photo -->
+    <section id="hero" class="hero-section d-flex align-items-center text-white">
+      <div class="container py-5">
+        <div class="row">
+
+          <!-- Text takes 7 out of 12 columns on desktop -->
+          <div class="col-lg-7">
+
+            <!-- Small red label above the title -->
+            <span class="badge red-badge text-uppercase mb-3 px-3 py-2">
+              Network & Leadership
+            </span>
+
+            <!-- Main page title (only one h1 per page) -->
+            <h1 class="display-4 fw-bold mb-3">
+              Equality in football starts on and off the pitch.
+            </h1>
+
+            <!-- Short subtitle -->
+            <p class="lead text-light text-opacity-75 mb-4">
+              A supportive network of women and allies working in and around the football industry
+              to celebrate talent, share opportunities, and drive real change.
+            </p>
+
+            <!-- Call-to-action buttons -->
+            <div class="d-flex flex-wrap gap-3">
+              <a href="#newsletter" class="btn red-button btn-lg px-4">Join the network</a>
+              <a href="#mission" class="btn btn-outline-light btn-lg px-4">Our mission</a>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+   
 
   <!-- bootstrap bundle (JS and Popper) -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
