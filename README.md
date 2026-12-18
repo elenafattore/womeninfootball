@@ -18,7 +18,7 @@ The goal is to redesign the layout and visual identity using a custom color pale
 ## Credits & Assets
 
 * **Logo:** Official *Women in Football* (WIF) logo taken from the original [Women in Football website](https://www.womeninfootball.co.uk/) and used strictly for educational purposes.
-* **Hero Image (`imgs/hero-image.jpg`):** Custom illustration generated with Google Gemini to reflect the original website's stadium aesthetic and *Women in Football* branding.
+* **Hero Image (`imgs/hero-image.jpg`):** Custom illustration generated with Google Gemini. 
 
 ## AI Use Declaration
 *(To be completed before final submission)*
