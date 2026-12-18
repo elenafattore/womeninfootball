@@ -13,7 +13,46 @@
   <link href="./styles/mystyle.css" rel="stylesheet">
 </head>
 <body>
+ <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-wif-dark border-bottom border-secondary border-opacity-25">
+      <div class="container">
 
+        <!-- Original logo inverted to white via CSS -->
+        <a class="navbar-brand d-flex align-items-center" href="#hero">
+          <img src="./imgs/logo.png" alt="Women in Football logo" height="36" class="logo-mono-white">
+        </a>
+
+        <!-- Responsive hamburger button -->
+        <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#mainNav"
+                aria-controls="mainNav"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+            <li class="nav-item">
+              <a class="nav-link active" href="#mission">Mission</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#highlights">Campaigns</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#news">Latest News</a>
+            </li>
+            <li class="nav-item ms-lg-2">
+              <a class="btn btn-wif-red btn-sm px-3" href="#newsletter">Join Us</a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </nav>
+   </header>
   
 
   <!-- bootstrap bundle (JS and Popper) -->
